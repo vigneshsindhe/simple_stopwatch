@@ -1,0 +1,6 @@
+{
+  "appTitle": "Stopwatch",
+  "updateIntervalMs": 10,
+  "showMilliseconds": true,
+  "theme": "dark"
+}
