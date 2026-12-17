@@ -1,0 +1,10 @@
+{
+  "name": "stopwatch-project",
+  "version": "1.0.0",
+  "description": "A simple stopwatch web app",
+  "scripts": {
+    "start": "npx serve .",
+    "setup": "powershell -ExecutionPolicy Bypass -File scripts/setup.ps1"
+  },
+  "author": "sindhe31"
+}
