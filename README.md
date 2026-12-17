@@ -1,1 +1,1 @@
-# simple-stopwatch
+# simple stopwatch
